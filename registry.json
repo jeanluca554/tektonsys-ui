@@ -1498,6 +1498,35 @@
           "type": "registry:component"
         }
       ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "title": "Collapsible",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/ui/collapsible.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "example-collapsible",
+      "type": "registry:component",
+      "title": "Collapsible example",
+      "registryDependencies": [
+        "@ds/collapsible",
+        "@ds/button"
+      ],
+      "files": [
+        {
+          "path": "registry/new-york/examples/collapsible-demo.tsx",
+          "type": "registry:component"
+        }
+      ]
     }
   ]
 }
